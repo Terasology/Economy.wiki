@@ -17,7 +17,7 @@ The only thing you really have to do is to implement the [StorageComponentHandle
 Then you are already done :). Keep in mind that the handler most likely has to translate the resource representation within the economy module (String type, int amount) into your own, which will most likely be an actual item. I'll try to set up the a standard handler for the core stuff as a good example. For now you can use the very simple [InfiniteStorageHandler](https://github.com/Terasology/Economy/blob/master/src/main/java/org/terasology/economy/InfiniteStorageHandler.java) for the [InfiniteStorageComponent](https://github.com/Terasology/Economy/blob/master/src/main/java/org/terasology/economy/components/InfiniteStorageComponent.java) as a rough guide.   
 
 ## 3. Interacting with the logistic system
-Using the logistic capabilities of this module is pretty straightforward: You'll find the current available actions in the [events](https://github.com/Terasology/Economy/tree/master/src/main/java/org/terasology/economy/events) folder. Just send them from the entity of your choice the system should to the rest!
+Using the logistic capabilities of this module is pretty straightforward: You'll find the current available actions in the [events](https://github.com/Terasology/Economy/tree/master/src/main/java/org/terasology/economy/events) folder. Just send them from the entity of your choice and the system should to the rest!
 Current actions include:  
 Store resource in a target.  
 Draw resource from a target.  
