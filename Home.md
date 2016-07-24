@@ -4,7 +4,7 @@ I'll try to extend this wiki and provide an easy walkthrough/tutorial in the fut
 For now, you can find some basic guidelines here.
 
 There are currently two ways you can use this mod:
-**1. Create resource production and consumer entities.**
+**1. Create resource production and consumer entities.**  
 **2. Make your custom storage component compatible with other storage/logistic systems.**
 
 ## 1. Creating resource producers/consumers
