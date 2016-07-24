@@ -5,7 +5,7 @@ For now, you can find some basic guidelines here.
 
 ## Table of contents  
 **1. Create resource production and consumer entities.**  
-**2. Make your custom storage component compatible with other storage/logistic systems.**
+**2. Make your custom storage component compatible with other storage/logistic systems.**  
 **3. Interacting with the logistic interface.**
 
 ## 1. Creating resource producers/consumers
