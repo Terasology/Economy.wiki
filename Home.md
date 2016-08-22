@@ -19,10 +19,11 @@ Then you are already done :). Keep in mind that the handler most likely has to t
 ## 3. Interacting with the logistic system
 Using the logistic capabilities of this module is pretty straightforward: You'll find the current available actions in the [events](https://github.com/Terasology/Economy/tree/master/src/main/java/org/terasology/economy/events) folder. Just send them from the entity of your choice and the system should to the rest!
 Current actions include:  
-Store resource in a target.  
-Draw resource from a target.  
-Create resource.
-Destroy resource.  
+* Store resource in a target.  
+* Draw resource from a target.  
+* Create resource.
+* Destroy resource.  
 Conditioned production of resources and store them in a target: The condition here is currently only that the specified consumption resources are available in the respective entity and that the target has enough storage capacity.  
-Request information: Get the resources and their amount.  
+* Request information: Get the resources and their amount.  
+
 I have plans to include a _condition_ interface, which will allow to check target/origin entities for extra conditions that you can specify.  
