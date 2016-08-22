@@ -23,6 +23,6 @@ Store resource in a target.
 Draw resource from a target.  
 Create resource.
 Destroy resource.  
-Conditioned production of resources and store them in a target: The condition here is currently only that the specified consumption resources are available in the respective entity and that the target has enough storage capacity. 
+Conditioned production of resources and store them in a target: The condition here is currently only that the specified consumption resources are available in the respective entity and that the target has enough storage capacity.  
 Request information: Get the resources and their amount.  
 I have plans to include a _condition_ interface, which will allow to check target/origin entities for extra conditions that you can specify.  
